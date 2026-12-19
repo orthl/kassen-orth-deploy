@@ -8,6 +8,8 @@ ErrorDocument 404 /404.html
   RewriteEngine On
   RewriteCond %{HTTPS} off
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+  # Alte Event-URL zusammengelegt mit „Kasse mieten“ (19.12.2026)
+  RewriteRule ^kasse-mieten-events/?$ /kasse-mieten/ [L,R=301]
 </IfModule>
 
 # Korrekte MIME-Typen
@@ -44,3 +46,6 @@ ErrorDocument 404 /404.html
 
 # Verzeichnis-Listing aus
 Options -Indexes
+
+# alte Adresse der Live-Seite bis 19.12.2026
+RedirectMatch 301 ^/kasse-mieten-events/?$ /kasse-mieten/

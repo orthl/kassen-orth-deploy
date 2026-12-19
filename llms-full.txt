@@ -1,9 +1,9 @@
 # Kassen Orth
 
-> Kassensystem mit TSE, Einrichtung vor Ort und Anbindung ans Kartenterminal zum Festpreis: für Gastronomie, Einzelhandel, Friseure und Events im Saarland und in der Region Trier.
+> Kassensysteme im Saarland und in der Region Trier: Kasse mit TSE, Kartenterminal und Einrichtung vor Ort zum Festpreis ab 1.900 € netto. Ein Ansprechpartner.
 
 ## Über Kassen Orth
-Inhaber: Lucas Orth. Sitz: Losheim am See, Saarland. Einsatzgebiet: Saarland und Region Trier. Telefon: +49 176 4655 1183. E-Mail: info@kassen-orth.de. Website: https://kassen-orth.de/
+Inhaber: Lucas Orth. Sitz: Losheim am See, Saarland. Einsatzgebiet: Saarland und Region Trier. Telefon: +49 176 4655 1183. E-Mail: info@lucas-orth.de. Website: https://kassen-orth.de/
 Google-Bewertung des Inhabers: 5,0 von 5 Sternen bei 31 Bewertungen.
 
 ## Preise (netto zzgl. USt., Stand November 2026)
@@ -43,7 +43,7 @@ Funktionen:
 
 ### 7 % auf Speisen: Was an der Kasse stimmen muss
 Seit dem 1. Januar 2026 gilt für Speisen in der Gastronomie dauerhaft der ermäßigte Steuersatz von 7 %, egal ob vor Ort gegessen, mitgenommen oder geliefert. Getränke bleiben bei 19 %. Für die Kasse heißt das: Jeder Artikel braucht den richtigen Steuersatz, und Kombipreise wie Mittagsmenü mit Getränk oder ein Buffet mit Getränken müssen aufgeteilt werden.
-Bei der Einrichtung lege ich Ihre Karte so an, dass das stimmt, und halte die Einstellungen für die Verfahrensdokumentation fest. Mehr dazu im Ratgeber zu 7 % auf Speisen.
+Bei der Einrichtung lege ich Ihre Karte so an, dass das stimmt, und halte die Einstellungen für die Verfahrensdokumentation fest. Mehr dazu im Ratgeber [7 % auf Speisen in der Gastronomie](/ratgeber/mehrwertsteuer-gastronomie-7-prozent/).
 
 ### Typische Ausstattung für ein Restaurant
 - Ein Kassentablet an der Theke, ein zweites Gerät für den Service
@@ -88,8 +88,15 @@ Im Erstgespräch schauen wir uns an, wie bei Ihnen verkauft wird, und ich richte
 - BestPay-Kartenterminal
 - Speedy Kasse mit TSE und Ihren Artikeln
 
+### So läuft die Einrichtung im Laden ab
+- Im Erstgespräch schauen wir, wie bei Ihnen verkauft wird: Barcodes, Schnelltasten, Gewichtsartikel oder Pfand
+- Sie schicken mir Ihre Artikel als Excel- oder CSV-Liste, ich lege sie mit Gruppen, Preisen und Steuersätzen an
+- Ich baue Kasse, Bondrucker, Schublade und Scanner bei Ihnen auf, alles am LAN-Kabel
+- Ich binde das BestPay-Terminal an und schule Ihr Team an der Kasse
+- Sie bekommen die Checkliste für die Meldung beim Finanzamt
+
 ### Offene Ladenkasse und Kassenpflicht
-Viele kleine Läden führen noch eine offene Ladenkasse. Der Gesetzentwurf vom September 2026 sieht ab 2028 eine Pflicht zur elektronischen Kasse für Betriebe mit mehr als 100.000 € Umsatz vor. Beschlossen ist das noch nicht. Wer umstellen will, sollte das in Ruhe 2027 tun und nicht im Dezember. Details im Ratgeber zur Kassenpflicht.
+Viele kleine Läden führen noch eine offene Ladenkasse. Ab 2028 gilt eine Pflicht zur elektronischen Kasse für Betriebe mit mehr als 100.000 € Umsatz. Der Bundestag hat das Zweite Kassengesetz am 11. Dezember 2026 beschlossen, der Bundesrat hat am 18. Dezember 2026 zugestimmt. Wer umstellen muss, sollte das in Ruhe 2027 tun und nicht im Dezember. Details im Ratgeber [Kassenpflicht ab 2028](/ratgeber/kassenpflicht-2028/).
 
 Empfehlung: Für einen Laden mit einer Kasse und einem Bondrucker passt Kasse Kompakt, das Kartenterminal binde ich an. Kommt ein Scanner, ein zweiter Drucker oder eine zweite Kasse dazu, ist es Kasse Komplett.
 
@@ -97,6 +104,8 @@ Fragen:
 - Kann ich meine Artikel aus der alten Kasse übernehmen? Meist ja. Aus einer Excel- oder CSV-Liste übernehme ich Artikel, Preise und Gruppen.
 - Brauche ich einen Barcode-Scanner? Nur bei vielen verpackten Artikeln. In der Bäckerei reichen oft Schnelltasten mit Bildern.
 - Kann die Kasse Pfand abrechnen? Ja. Pfand wird automatisch mitgebucht, Rückgaben und Pfandbons sind möglich.
+- Muss ich die Ladenkasse beim Finanzamt melden? Ja. Seit 2025 wird jede elektronische Kasse über Mein ELSTER gemeldet, innerhalb eines Monats nach Anschaffung. Sie bekommen von mir eine Checkliste mit allen Angaben zu Kasse und TSE.
+- Was passiert, wenn die Kasse im Laden ausfällt? Zuerst helfe ich per Fernwartung. Klappt das nicht, komme ich vorbei. Mit dem Wartungsvertrag bekommen Sie zusätzlich eine Ersatzkasse, damit Sie weiterverkaufen können.
 - Bekomme ich einen Tagesabschluss für den Steuerberater? Ja. Umsätze nach Gruppen und Zahlarten lassen sich exportieren, die Daten für die Kassennachschau liegen im Format DSFinV-K vor.
 - Was kostet eine Ladenkasse? Kasse Kompakt kostet 1.900 € einmalig, netto, mit Hardware, Einrichtung und Ihren Artikeln. Dazu kommen die Software-Gebühren beim Anbieter, das Kartenterminal über BestPay und auf Wunsch der Wartungsvertrag für 39 € im Monat.
 
@@ -114,7 +123,7 @@ Funktionen:
 - Klein am Empfang: Ein Tablet mit Bondrucker und Schublade braucht wenig Platz.
 
 ### Offene Ladenkasse im Salon: Was sich ändern kann
-Viele Salons arbeiten noch mit einer offenen Ladenkasse und einem Kassenbuch. Der Regierungsentwurf zum Zweiten Kassengesetz sieht ab dem 1. Januar 2028 eine Pflicht zur elektronischen Kasse für Betriebe mit mehr als 100.000 € Umsatz vor. Wer weniger als 12.000 € im Jahr bar einnimmt, wäre ausgenommen. Beschlossen ist das noch nicht.
+Viele Salons arbeiten noch mit einer offenen Ladenkasse und einem Kassenbuch. Das Zweite Kassengesetz bringt ab dem 1. Januar 2028 eine Pflicht zur elektronischen Kasse für Betriebe mit mehr als 100.000 € Umsatz. Wer weniger als 12.000 € im Jahr bar einnimmt, ist ausgenommen. Der Bundestag hat das Gesetz am 11. Dezember 2026 beschlossen, der Bundesrat hat am 18. Dezember 2026 zugestimmt.
 Eine elektronische Kasse spart schon heute das Zählen und Nachtragen am Abend und liefert dem Steuerberater saubere Zahlen.
 
 ### Typische Ausstattung für einen Salon
@@ -123,16 +132,25 @@ Eine elektronische Kasse spart schon heute das Zählen und Nachtragen am Abend u
 - BestPay-Kartenterminal
 - Speedy Kasse mit TSE, Leistungen, Produkten und Mitarbeitern
 
+### So läuft die Einrichtung im Salon ab
+- Im Erstgespräch klären wir Leistungen, Produkte, Gutscheine und wie viele Mitarbeiter kassieren
+- Ich lege Leistungen und Produkte als Artikel an und für jeden Mitarbeiter einen eigenen Benutzer
+- Am Empfang baue ich Tablet, Bondrucker und Schublade auf, alles am LAN-Kabel
+- Ich binde das BestPay-Terminal an und zeige Ihnen Kassieren, Gutscheine und den Tagesabschluss
+- Ihr Terminbuch bleibt wie es ist, die Kasse übernimmt das Bezahlen
+
 Empfehlung: Für die meisten Salons passt Kasse Kompakt, das Kartenterminal binde ich an. Mit dem Wartungsvertrag bekommen Sie bei einem Ausfall eine Ersatzkasse.
 
 Fragen:
-- Ich habe nur eine offene Ladenkasse. Muss ich wechseln? Heute noch nicht. Der Gesetzentwurf sieht ab 2028 eine Kassenpflicht ab 100.000 € Umsatz vor. Beschlossen ist er noch nicht.
+- Ich habe nur eine offene Ladenkasse. Muss ich wechseln? Heute noch nicht. Ab 2028 gilt eine Kassenpflicht für Betriebe mit mehr als 100.000 € Umsatz, wer weniger als 12.000 € im Jahr bar einnimmt, ist ausgenommen. Das Gesetz hat der Bundestag am 11. Dezember 2026 beschlossen, der Bundesrat hat am 18. Dezember zugestimmt.
 - Kann ich Termine in der Kasse planen? Die Speedy Kasse ist keine Terminplanung. Ihr Terminbuch läuft weiter, die Kasse übernimmt das Bezahlen.
 - Kann ich Umsätze je Mitarbeiter sehen? Ja. Jeder Mitarbeiter meldet sich mit eigenem Benutzer an, die Umsätze sind zugeordnet.
+- Muss ich die Kasse im Salon beim Finanzamt melden? Ja. Jede elektronische Kasse wird seit 2025 über Mein ELSTER gemeldet, innerhalb eines Monats nach Anschaffung. Die Angaben dafür bekommen Sie als Checkliste.
+- Was passiert, wenn die Kasse ausfällt? Zuerst helfe ich per Fernwartung, sonst komme ich vorbei. Mit dem Wartungsvertrag bekommen Sie eine Ersatzkasse.
 - Wie funktionieren Gutscheine? Gutscheine werden als Artikel verkauft und beim Einlösen verrechnet. Steuerlich wird das bei der Einrichtung richtig angelegt.
 - Was kostet die Kasse für den Salon? Kasse Kompakt kostet 1.900 € einmalig, netto, mit Hardware, Einrichtung und Ihren Artikeln. Software-Gebühren und Kartenterminal rechnen die Anbieter direkt ab, der Wartungsvertrag kostet 39 € im Monat.
 
-## Kasse mieten für Vereinsfest, Weinfest und Markt (https://kassen-orth.de/kasse-mieten-events/)
+## Kasse mieten für Feste, Vereine und Events (https://kassen-orth.de/kasse-mieten/)
 Für Vereine und Veranstalter, die jedes Jahr feiern: Eventkasse für 249 € netto je Kasse und Wochenende. Ihre Artikel tragen Sie in meine Excel-Vorlage ein, ich bereite die Kasse damit vor.
 Eine Eventkasse lohnt sich, wenn Ihr Verein mehrere Feste im Jahr hat, an mehreren Ständen kassiert wird oder Kartenzahlung gewünscht ist. Dann spart sie das Zählen am Abend und liefert eine saubere Abrechnung für Kassenwart und Steuerberater.
 Nicht jedes Fest braucht eine elektronische Kasse. Wer nur bar verkauft und wenige Artikel hat, darf heute weiter mit offener Ladenkasse und Kassenbericht arbeiten. Sobald aber eine elektronische Kasse im Einsatz ist, gelten TSE, Belegausgabe und Meldung beim Finanzamt, auch für gemietete Geräte.
@@ -152,7 +170,7 @@ Funktionen:
 - Veranstalter, die Pfand oder Bons sauber abrechnen müssen
 
 ### Wann eine offene Ladenkasse reicht
-Bei kleinen Festen mit wenigen Artikeln und reinem Barverkauf ist eine offene Ladenkasse mit täglichem Kassenbericht heute erlaubt und oft einfacher. Eine elektronische Kasse bringt zusätzliche Pflichten mit: TSE, Belegausgabe und die Meldung beim Finanzamt nach Anschaffung und nach Rückgabe. Ob Ihr Verein umsteigen sollte, klären Sie am besten mit Ihrem Steuerberater. Mehr dazu im Ratgeber zur Kasse fürs Vereinsfest.
+Bei kleinen Festen mit wenigen Artikeln und reinem Barverkauf ist eine offene Ladenkasse mit täglichem Kassenbericht heute erlaubt und oft einfacher. Eine elektronische Kasse bringt zusätzliche Pflichten mit: TSE, Belegausgabe und die Meldung beim Finanzamt nach Anschaffung und nach Rückgabe. Ob Ihr Verein umsteigen sollte, klären Sie am besten mit Ihrem Steuerberater. Mehr dazu im Ratgeber [Kasse fürs Vereinsfest](/ratgeber/kasse-vereinsfest/).
 
 ### So läuft die Miete ab
 - Sie bekommen die Excel-Vorlage und tragen Artikel und Preise ein
@@ -160,8 +178,14 @@ Bei kleinen Festen mit wenigen Artikeln und reinem Barverkauf ist eine offene La
 - Nach dem Fest bekommen Sie die Auswertung, ich lagere die TSE für das nächste Mal ein
 - Die Meldung beim Finanzamt erledigen Sie mit meiner Checkliste
 
+### Registrierkasse für Vereine
+Viele Vereine kassieren nur ein- oder zweimal im Jahr. Dann ist die Miete je Wochenende meist günstiger als eine eigene Kasse. Ihre Artikelliste bleibt in der Vorlage gespeichert, die TSE lagere ich bis zum nächsten Fest ein. Was Vereine heute müssen und was ab 2028 gilt, steht im Ratgeber [Kassenpflicht für Vereine](/ratgeber/kassenpflicht-vereine/).
+
+### Kasse dauerhaft mieten
+Für den Dauerbetrieb im Vereinsheim, Laden oder Café gibt es Kasse Kompakt und Kasse Komplett auch als Monatsmiete, ohne Anzahlung. Den Betrag nenne ich im Angebot.
+
 ### Foodtruck und Wochenmarkt
-Wer jede Woche verkauft, fährt mit einer eigenen Kasse besser als mit Miete. Dafür passt Kasse Kompakt für 1.900 € einmalig, das Kartenterminal binde ich an.
+Wer jede Woche verkauft, fährt mit einer eigenen Kasse besser als mit Miete je Wochenende. Dafür passt Kasse Kompakt für 1.900 € einmalig oder als Monatsmiete, das Kartenterminal binde ich an.
 
 Empfehlung: Für einzelne Feste passt die Eventkasse für 249 € je Kasse und Wochenende, die TSE kommt einmalig dazu. Für den wöchentlichen Markt oder den Foodtruck passt Kasse Kompakt.
 
@@ -171,11 +195,14 @@ Fragen:
 - Warum muss ich die TSE kaufen? Die TSE gehört zu Ihren Aufzeichnungen. Sie kaufen sie einmal, ich lagere sie ein und setze sie bei Ihrem nächsten Fest wieder ein.
 - Wie früh muss ich die Kasse anfragen? Am besten vier Wochen vorher, damit Vorlage, Artikel und Geräte rechtzeitig fertig sind.
 - Was ist im Preis enthalten? Eine Kasse mit Bondrucker und Schublade für bis zu vier Tage und bis zu 50 Artikel aus der Vorlage. Kartenterminal, weitere Kassen und Lieferung stehen im Angebot.
+- Kann ich eine Registrierkasse auch dauerhaft mieten? Ja. Kasse Kompakt und Kasse Komplett gibt es auch als Monatsmiete, ohne Anzahlung. Den Betrag nenne ich im Angebot.
+- Braucht unser Verein ab 2028 eine Kasse? Die Kassenpflicht ab 2028 gilt für Betriebe mit mehr als 100.000 € Umsatz, wer weniger als 12.000 € im Jahr bar einnimmt, ist ausgenommen. Vereine nennt das Gesetz nicht ausdrücklich. Klären Sie Ihren Fall mit Ihrem Steuerberater, Details im Ratgeber zur Kassenpflicht für Vereine.
 
-## Kassensysteme im Saarland – eingerichtet vor Ort (https://kassen-orth.de/kassensystem-saarland/)
-Von Losheim am See aus richte ich Kassen im ganzen Saarland ein, bei Ihnen vor Ort.
-Kassen Orth sitzt in Losheim am See im Landkreis Merzig-Wadern. Von hier aus richte ich Kassensysteme für Gastronomie, Einzelhandel, Salons und Vereine im ganzen Saarland ein: vom Café in Merzig über die Bäckerei in Saarlouis bis zum Imbiss in Saarbrücken.
-Die Einrichtung und Schulung mache ich bei Ihnen vor Ort. Danach helfe ich per Fernwartung: Updates, neue Artikel oder Preisänderungen erledige ich, ohne dass jemand anreisen muss. Mit dem Wartungsvertrag ist das inklusive, sonst nach Aufwand.
+## Kassensystem vor Ort im Saarland: von Merzig bis Homburg (https://kassen-orth.de/kassensystem-saarland/)
+Von Losheim am See aus komme ich zu Ihnen in den Betrieb, von Merzig über Saarlouis und Neunkirchen bis Homburg. Aufbau und Schulung sind im Festpreis.
+Kassen Orth sitzt in Losheim am See im Landkreis Merzig-Wadern. Von hier aus richte ich Kassensysteme für Gastronomie, Einzelhandel, Salons und Vereine im ganzen Saarland ein: vom Café in Merzig über die Bäckerei in Saarlouis bis zum Imbiss in Saarbrücken. Für Saarbrücken gibt es eine eigene Seite: [Kassensystem in Saarbrücken](/kassensystem-saarbruecken/).
+Die Einrichtung und Schulung mache ich bei Ihnen vor Ort. Danach helfe ich per Fernwartung: Updates, neue Artikel oder Preisänderungen erledige ich, ohne dass jemand anreisen muss. Streikt die Kasse, komme ich vorbei. Mit dem Wartungsvertrag ist das inklusive, sonst nach Aufwand.
+Ob Sie Registrierkasse, Kassensystem oder Ladenkasse sagen: Gemeint ist bei mir immer eine Kasse mit TSE, die beim Finanzamt gemeldet wird, mit Bondrucker, Schublade und angebundenem Kartenterminal.
 Orte: Losheim am See, Merzig, Mettlach, Wadern, Saarlouis, Dillingen, Lebach, Saarbrücken, Völklingen, St. Wendel, Neunkirchen, Homburg.
 
 ### Für welche Betriebe im Saarland
@@ -186,22 +213,66 @@ Orte: Losheim am See, Merzig, Mettlach, Wadern, Saarlouis, Dillingen, Lebach, Sa
 - Foodtrucks und Marktstände
 
 ### Vor Ort und per Fernwartung
-Im Landkreis Merzig-Wadern bin ich am schnellsten bei Ihnen. Im übrigen Saarland komme ich zur Einrichtung und Schulung, bei Bedarf auch später noch einmal. Die meisten Anliegen danach, etwa neue Artikel, Preisänderungen oder Updates, löse ich per Fernwartung.
+Im Landkreis Merzig-Wadern bin ich am schnellsten bei Ihnen. Im übrigen Saarland, etwa in Saarlouis, Dillingen oder Saarbrücken, komme ich zur Einrichtung und Schulung, bei Bedarf auch später noch einmal. Die meisten Anliegen danach, etwa neue Artikel, Preisänderungen oder Updates, löse ich per Fernwartung.
 
 ### Kasse beim Finanzamt melden
-Seit 2025 muss jede elektronische Kasse dem Finanzamt gemeldet werden, über Mein ELSTER und innerhalb eines Monats nach Anschaffung. Zuständig ist das Finanzamt Ihres Betriebs. Nach der Einrichtung bekommen Sie eine Checkliste mit allen Angaben zu Kasse und TSE, die Sie für die Meldung brauchen.
+Seit 2025 muss jede elektronische Kasse dem Finanzamt gemeldet werden, über Mein ELSTER und innerhalb eines Monats nach Anschaffung. Zuständig ist das Finanzamt Ihres Betriebs. Wie das geht, steht im Ratgeber [Kasse beim Finanzamt melden](/ratgeber/kasse-beim-finanzamt-melden/). Nach der Einrichtung bekommen Sie eine Checkliste mit allen Angaben zu Kasse und TSE, die Sie für die Meldung brauchen.
 
 Fragen:
 - Kommen Sie auch nach Saarbrücken oder Homburg? Ja. Zur Einrichtung und Schulung komme ich im ganzen Saarland zu Ihnen. Danach läuft das meiste per Fernwartung.
 - Ist die Einrichtung vor Ort im Preis enthalten? Ja, Einrichtung und Schulung bei Ihnen sind Teil der Pakete. Alles Weitere steht vorab im Festpreis-Angebot.
+- Kommen Sie auch nach Saarlouis? Ja. Saarlouis, Dillingen und Lebach gehören zu meinem Einsatzgebiet. Ich richte die Kasse bei Ihnen ein und schule Ihr Team.
 - Gibt es Eventkassen für Feste im Saarland? Ja. Die Eventkasse kostet 249 € netto je Kasse und Wochenende. Ihre Artikel übernehme ich aus meiner Excel-Vorlage.
 - Wer meldet die Kasse beim Finanzamt? Sie selbst oder Ihr Steuerberater, über Mein ELSTER. Sie bekommen von mir eine Checkliste mit allen Angaben zu Kasse und TSE.
 
-## Kassensystem in Trier, Konz und Saarburg (https://kassen-orth.de/kassensystem-trier/)
-Von Gusterath aus richte ich Kassen in Trier, im Landkreis Trier-Saarburg und bis Bitburg ein, bei Ihnen vor Ort.
+## Kassensystem in Saarbrücken: Vor-Ort-Termin zum Festpreis (https://kassen-orth.de/kassensystem-saarbruecken/)
+Ich komme von Losheim am See zu Ihnen nach Saarbrücken, baue die Kasse auf und schule Ihr Team. Den Festpreis kennen Sie vorher.
+Kassen Orth sitzt in Losheim am See. Nach Saarbrücken komme ich zur Einrichtung und Schulung zu Ihnen in den Betrieb, so wie überall im Saarland. Wenn ich wieder fahre, steht die Kasse am Tresen und läuft.
+Danach helfe ich per Fernwartung: neue Artikel, Preise oder Updates spiele ich ein, ohne dass jemand anreisen muss. Streikt die Kasse, komme ich vorbei. Mit dem Wartungsvertrag bekommen Sie zusätzlich eine Ersatzkasse.
+Orte: Saarbrücken, Völklingen, Regionalverband Saarbrücken.
+
+### So läuft der Vor-Ort-Termin in Saarbrücken
+- Erstgespräch am Telefon oder bei Ihnen: Branche, Tresen, Artikel und Kartenzahlung
+- Schriftliches Angebot mit Festpreis, Geräten und Starttermin
+- Ich fahre von Losheim am See zu Ihnen, baue Kasse, Drucker und Schublade auf, alles am LAN-Kabel
+- Ich lege Ihre Artikel an, binde das Kartenterminal an und schule Ihr Team
+- Sie bekommen die Checkliste für die Meldung beim Finanzamt
+
+### Anfahrt von Losheim am See
+Mein Sitz ist Losheim am See im Landkreis Merzig-Wadern, im Norden des Saarlands. Von dort fahre ich zum Termin zu Ihnen nach Saarbrücken. Einrichtung und Schulung vor Ort sind im Festpreis enthalten, auch in Saarbrücken. Nach dem Start löse ich die meisten Anliegen per Fernwartung, bei Problemen komme ich wieder vorbei.
+
+### Was Sie vor dem Termin vorbereiten
+- Ihre Artikel mit Preisen als Excel- oder CSV-Liste, gern auch die Speisekarte
+- Einen LAN-Anschluss am Tresen: Kasse und Drucker laufen bei mir am Kabel, nicht im WLAN
+- Den Vertrag mit BestPay für das Kartenterminal, falls Sie Kartenzahlung wollen
+- Zeit mit Ihrem Team für die Schulung an der Kasse
+
+### Für welche Betriebe
+Ich richte Kassen für Restaurants, Cafés und Imbisse ein, für Läden und Bäckereien, für Friseure und Kosmetikstudios und für Vereine mit Festen. Welche Ausstattung passt, hängt von Ihrem Betrieb ab. Die Branchenseiten zeigen, was jeweils dazugehört.
+
+### Kasse beim Finanzamt Saarbrücken melden
+Seit 2025 wird jede elektronische Kasse über Mein ELSTER gemeldet, innerhalb eines Monats nach Anschaffung. Zuständig ist das Finanzamt Ihres Betriebs. Die Angaben zu Kasse und TSE bekommen Sie von mir als Checkliste.
+
+Fragen:
+- Kommen Sie für die Einrichtung nach Saarbrücken? Ja. Einrichtung und Schulung bei Ihnen vor Ort sind Teil der Pakete, auch in Saarbrücken. Ich komme von Losheim am See.
+- Was passiert, wenn meine Kasse ausfällt? Zuerst helfe ich per Fernwartung. Klappt das nicht, komme ich vorbei. Mit dem Wartungsvertrag bekommen Sie zusätzlich eine Ersatzkasse.
+- Was kostet ein Kassensystem in Saarbrücken? Dasselbe wie überall: Kasse Kompakt 1.900 €, Kasse Komplett 2.900 €, jeweils einmalig und netto, mit Einrichtung vor Ort. Die Eventkasse kostet 249 € je Kasse und Wochenende.
+- Gibt es die Kasse auch zur Miete? Ja. Für Feste gibt es die Eventkasse je Wochenende, für den Dauerbetrieb Kasse Kompakt und Komplett auch als Monatsmiete. Den Betrag nenne ich im Angebot. Mehr dazu auf der Seite Kasse mieten.
+- Was muss ich für den Termin vorbereiten? Ihre Artikelliste als Excel oder CSV und einen LAN-Anschluss am Tresen. Für die Kartenzahlung brauchen Sie den Vertrag mit BestPay.
+- Machen Sie auch Netzwerk und Webseite? Ja. Kasse, Netzwerk, Webseite und Betreuung bekommen Sie bei mir aus einer Hand, von einem Ansprechpartner.
+
+## Kassensystem in Trier: Vor-Ort-Termin zum Festpreis (https://kassen-orth.de/kassensystem-trier/)
+Ich wohne in Gusterath bei Trier. Von dort komme ich zu Ihnen in den Betrieb, baue die Kasse auf und schule Ihr Team. Den Festpreis kennen Sie vorher.
 Für Betriebe in Trier und im Landkreis Trier-Saarburg bin ich kurz erreichbar: Ich wohne in Gusterath bei Trier. Ob Café in der Innenstadt, Laden in Konz, Weingut an der Saar oder Imbiss in Schweich, ich richte die Kasse bei Ihnen ein und schule Ihr Team.
-Nach dem Start helfe ich per Fernwartung. Neue Artikel, Preise oder Updates spiele ich ein, ohne dass jemand vorbeikommen muss. Mit dem Wartungsvertrag ist das inklusive, sonst nach Aufwand.
+Nach dem Start helfe ich per Fernwartung. Neue Artikel, Preise oder Updates spiele ich ein, ohne dass jemand vorbeikommen muss. Streikt die Kasse, komme ich vorbei. Mit dem Wartungsvertrag ist das inklusive, sonst nach Aufwand.
 Orte: Trier, Konz, Saarburg, Schweich, Hermeskeil, Bitburg, Gusterath, Waldrach, Kell am See, Trierweiler, Mertesdorf.
+
+### So läuft der Vor-Ort-Termin in Trier
+- Erstgespräch am Telefon oder bei Ihnen: Branche, Tresen, Artikel und Kartenzahlung
+- Schriftliches Angebot mit Festpreis, Geräten und Starttermin
+- Ich komme von Gusterath zu Ihnen, baue Kasse, Drucker und Schublade auf, alles am LAN-Kabel
+- Ich lege Ihre Artikel an, binde das Kartenterminal an und schule Ihr Team
+- Sie bekommen die Checkliste für die Meldung beim Finanzamt
 
 ### Für welche Betriebe in der Region Trier
 - Cafés, Restaurants und Bars in der Innenstadt
@@ -213,6 +284,15 @@ Orte: Trier, Konz, Saarburg, Schweich, Hermeskeil, Bitburg, Gusterath, Waldrach,
 ### Weingut: Hofverkauf und Straußwirtschaft auf einer Kasse
 Viele Weingüter verkaufen Flaschen ab Hof und bewirten in der Saison Gäste. Auf einer Kasse lässt sich beides abbilden: Flaschenverkauf, Speisen mit 7 % und Getränke vor Ort mit 19 %, getrennt nach Artikelgruppen. Für Weinfeste kommt die Eventkasse dazu.
 
+### Anfahrt von Gusterath bei Trier
+Ich wohne in Gusterath in der Verbandsgemeinde Ruwer, direkt bei Trier. Zur Einrichtung und Schulung fahre ich von dort zu Ihnen in den Betrieb, in Trier ebenso wie im Landkreis Trier-Saarburg. Das ist im Festpreis enthalten. Bei Problemen komme ich vorbei, das meiste andere erledige ich per Fernwartung.
+
+### Was Sie vor dem Termin vorbereiten
+- Ihre Artikel mit Preisen als Excel- oder CSV-Liste, beim Weingut auch die Weinliste
+- Einen LAN-Anschluss am Tresen: Kasse und Drucker laufen bei mir am Kabel, nicht im WLAN
+- Den Vertrag mit BestPay für das Kartenterminal, falls Sie Kartenzahlung wollen
+- Zeit mit Ihrem Team für die Schulung an der Kasse
+
 ### Bis Bitburg und darüber hinaus
 Bis Bitburg und in die Südeifel komme ich regulär zur Einrichtung zu Ihnen. Größere Installationen mit mehreren Kassen richte ich auch weiter weg in Rheinland-Pfalz ein; das klären wir im Erstgespräch.
 
@@ -220,32 +300,38 @@ Bis Bitburg und in die Südeifel komme ich regulär zur Einrichtung zu Ihnen. Gr
 Die Kassen und TSE, die ich einrichte, sind für Betriebe in Deutschland ausgelegt. Betriebe in Luxemburg betreue ich nicht.
 
 Fragen:
+- Kommen Sie für die Einrichtung nach Trier? Ja. Ich wohne in Gusterath bei Trier und komme zur Einrichtung und Schulung zu Ihnen in den Betrieb. Das ist im Festpreis enthalten.
+- Was kostet ein Kassensystem in Trier? Kasse Kompakt kostet 1.900 €, Kasse Komplett 2.900 €, jeweils einmalig und netto, mit Einrichtung vor Ort. Die Eventkasse für Weinfeste kostet 249 € je Kasse und Wochenende.
 - Kommen Sie auch nach Konz, Saarburg oder Hermeskeil? Ja. Im Landkreis Trier-Saarburg komme ich zur Einrichtung und Schulung zu Ihnen.
 - Kann ein Weingut Flaschen und Straußwirtschaft über eine Kasse abrechnen? Ja. Flaschen, Speisen mit 7 % und Getränke vor Ort mit 19 % laufen auf einer Kasse mit getrennten Artikelgruppen.
-- Was passiert, wenn meine Kasse ausfällt? Zuerst helfe ich per Fernwartung. Mit dem Wartungsvertrag bekommen Sie zusätzlich eine Ersatzkasse, damit Sie weiterkassieren können.
+- Was passiert, wenn meine Kasse ausfällt? Zuerst helfe ich per Fernwartung. Klappt das nicht, komme ich vorbei. Mit dem Wartungsvertrag bekommen Sie zusätzlich eine Ersatzkasse, damit Sie weiterkassieren können.
 - Betreuen Sie Betriebe in Luxemburg? Nein. Die Kassen sind für Betriebe in Deutschland ausgelegt.
+- Was muss ich für den Termin vorbereiten? Ihre Artikelliste als Excel oder CSV und einen LAN-Anschluss am Tresen. Für die Kartenzahlung brauchen Sie den Vertrag mit BestPay.
 
-## Ratgeber (Stand 23.11.2026)
+## Ratgeber (Stand 19.12.2026)
 
-### Kassenpflicht ab 2028: Was der Gesetzentwurf vorsieht (https://kassen-orth.de/ratgeber/kassenpflicht-2028/)
-Status: Geplant, nicht beschlossen – Regierungsentwurf vom 23.09.2026, Anhörung im Finanzausschuss am 07.12.2026.
-Kurz gesagt: Nach dem Regierungsentwurf zum Zweiten Kassengesetz (Kabinett 23.09.2026) sollen Betriebe mit mehr als 100.000 € Gesamtumsatz ab 1. Januar 2028 eine elektronische Kasse mit TSE nutzen müssen; wer weniger als 12.000 € im Jahr bar einnimmt, wäre ausgenommen. Beschlossen ist das Gesetz noch nicht (Stand 23.11.2026).
-Das Bundeskabinett hat am 23. September 2026 den Entwurf eines Zweiten Kassengesetzes beschlossen. Er sieht eine allgemeine Pflicht zur elektronischen Kasse vor. Beschlossen ist das Gesetz noch nicht: Die erste Lesung im Bundestag war am 6. November 2026, die Anhörung im Finanzausschuss ist für den 7. Dezember 2026 geplant.
-#### Wer wäre von der Kassenpflicht betroffen?
-- Betriebe mit mehr als 100.000 € Gesamtumsatz im Jahr
+### Kassenpflicht ab 2028: Was das Zweite Kassengesetz vorschreibt (https://kassen-orth.de/ratgeber/kassenpflicht-2028/)
+Status: Beschlossen – Bundestag 11.12.2026, Bundesrat 18.12.2026; Verkündung im Bundesgesetzblatt steht aus.
+Kurz gesagt: Ab 1. Januar 2028 müssen Betriebe mit Gewinneinkünften und mehr als 100.000 € Gesamtumsatz eine elektronische Kasse mit TSE nutzen; wer weniger als 12.000 € im Jahr bar einnimmt, ist ausgenommen. Der Bundestag hat das Zweite Kassengesetz am 11.12.2026 beschlossen, der Bundesrat am 18.12.2026 zugestimmt (Stand 19.12.2026).
+Die Kassenpflicht kommt. Der Bundestag hat das Zweite Kassengesetz am 11. Dezember 2026 beschlossen, der Bundesrat hat am 18. Dezember 2026 zugestimmt. Ab 1. Januar 2028 müssen Betriebe über der Umsatzgrenze elektronisch kassieren. Die Verkündung im Bundesgesetzblatt steht noch aus, den Endtext prüfe ich dann nach.
+#### Wer ist von der Kassenpflicht betroffen?
+- Steuerpflichtige mit Gewinneinkünften, also Gewerbe, freie Berufe sowie Land- und Forstwirtschaft
+- Mit mehr als 100.000 € Gesamtumsatz im Jahr, geprüft für jeden Betrieb gesondert
 - Ausgenommen, wer weniger als 12.000 € im Jahr bar einnimmt
-- Start laut Entwurf am 1. Januar 2028; im Koalitionsvertrag stand noch 2027
-#### Was soll sich sonst ändern?
+- Das Finanzamt kann befreien, etwa wenn die Grenze nur einmal überschritten wird; weitere Ausnahmen soll eine Verordnung regeln
+- Wer die Grenzen schon 2026 überschreitet, muss ab 1. Januar 2028 elektronisch kassieren
+#### Was ändert sich außer der Kassenpflicht?
 - Die offene Ladenkasse fällt für Betroffene weg
 - Statt Papierbon soll ein digitaler Beleg reichen, etwa per QR-Code oder E-Mail; auf Wunsch gibt es weiter Papier
 - Ein Wechsel der TSE soll gesondert gemeldet werden
 - Bußgeld bis 25.000 € bei Verstoß gegen die Kassenpflicht
+- Diese Punkte stammen aus dem Gesetzentwurf; den Endtext prüfe ich nach der Verkündung
 #### Was können Sie jetzt schon tun?
-Wer heute mit offener Ladenkasse arbeitet und über der Umsatzgrenze liegt, sollte 2027 umstellen, nicht im Dezember. Die Kasse muss eingerichtet, beim Finanzamt gemeldet und vom Team bedient werden können. Die Einzelheiten können sich im Gesetzgebungsverfahren noch ändern; diese Seite aktualisiere ich, sobald es beschlossen ist.
-- Ab wann gilt die Kassenpflicht? Laut Regierungsentwurf ab 1. Januar 2028. Das Gesetz ist noch nicht beschlossen; die Anhörung im Finanzausschuss ist für den 7. Dezember 2026 geplant.
-- Wer wäre von der Kassenpflicht betroffen? Betriebe mit mehr als 100.000 € Gesamtumsatz im Jahr. Ausgenommen wäre, wer weniger als 12.000 € im Jahr bar einnimmt.
+Wer heute mit offener Ladenkasse arbeitet und über der Umsatzgrenze liegt, sollte 2027 umstellen, nicht im Dezember. Die Kasse muss eingerichtet, beim Finanzamt gemeldet und vom Team bedient werden können. Ob Ihr Betrieb unter die Grenze fällt, klären Sie mit Ihrem Steuerberater. Die Kasse richte ich Ihnen zum Festpreis ein, etwa ein [Kassensystem für den Einzelhandel](/kassensystem-einzelhandel/).
+- Ab wann gilt die Kassenpflicht? Ab 1. Januar 2028. Der Bundestag hat das Gesetz am 11. Dezember 2026 beschlossen, der Bundesrat hat am 18. Dezember 2026 zugestimmt.
+- Wer ist von der Kassenpflicht betroffen? Betriebe mit Gewinneinkünften und mehr als 100.000 € Gesamtumsatz im Jahr, geprüft je Betrieb. Ausgenommen ist, wer weniger als 12.000 € im Jahr bar einnimmt.
 - Darf ich bis dahin eine offene Ladenkasse führen? Ja. Heute gibt es keine allgemeine Pflicht zur elektronischen Kasse; eine offene Ladenkasse mit täglichem Kassenbericht ist erlaubt.
-Quellen: IHK Hannover: Gesetzentwurf zur Einführung einer allgemeinen Kassenpflicht (https://www.ihk.de/hannover/hauptnavigation/recht/aktuell3/gesetzentwurf-zur-einfuehrung-einer-allgemeinen-kassenpflicht-7201352); PwC: Gesetzentwurf zur Kassenpflicht vom Bundeskabinett beschlossen (https://blogs.pwc.de/de/steuern-und-recht/article/257009/gesetzentwurf-zur-einfuehrung-einer-kassenpflicht-vom-bundeskabinett-beschlossen/); ZDH: Einführung Kassenpflicht (https://www.zdh.de/themen-und-positionen/zdh-positionen/zdh-kompakt/einfuehrung-kassenpflicht/)
+Quellen: Ebner Stolz: Bundestag beschließt Zweites Kassengesetz (11.12.2026) (https://www.ebnerstolz.de/de/unser-angebot/leistungen/steuerberatung/allgemeine-steuerberatung/zweites-kassengesetz-beschlossen-117429.html); Bundestag: Drucksache 21/8867 (Gesetzentwurf Zweites Kassengesetz) (https://dserver.bundestag.de/btd/21/088/2108867.pdf); IHK Hannover: Gesetzentwurf zur Einführung einer allgemeinen Kassenpflicht (https://www.ihk.de/hannover/hauptnavigation/recht/aktuell3/gesetzentwurf-zur-einfuehrung-einer-allgemeinen-kassenpflicht-7201352); PwC: Gesetzentwurf zur Kassenpflicht vom Bundeskabinett beschlossen (https://blogs.pwc.de/de/steuern-und-recht/article/257009/gesetzentwurf-zur-einfuehrung-einer-kassenpflicht-vom-bundeskabinett-beschlossen/); ZDH: Einführung Kassenpflicht (https://www.zdh.de/themen-und-positionen/zdh-positionen/zdh-kompakt/einfuehrung-kassenpflicht/)
 
 ### Kasse beim Finanzamt melden: So geht die Mitteilung über ELSTER (https://kassen-orth.de/ratgeber/kasse-beim-finanzamt-melden/)
 Status: Gilt bereits – Mitteilungspflicht nach § 146a Abs. 4 AO, seit 01.01.2025.
@@ -260,7 +346,7 @@ Seit dem 1. Januar 2025 gilt die Mitteilungspflicht für elektronische Aufzeichn
 - Art, Hersteller, Modell und Seriennummer der Kasse
 - Die TSE mit Seriennummer und Zertifikat
 - Datum der Anschaffung oder Außerbetriebnahme
-#### Ihre Checkliste nach der Einrichtung
+#### Welche Unterlagen brauchen Sie für die Meldung?
 Die Meldung machen Sie selbst oder Ihr Steuerberater. Bei jeder Kasse, die ich einrichte, bekommen Sie eine Checkliste mit allen Angaben zu Kasse und TSE, die Sie dafür brauchen, und den Fristen.
 - Bis wann muss ich eine neue Kasse melden? Innerhalb eines Monats nach der Anschaffung. Dasselbe gilt für die Außerbetriebnahme.
 - Wie melde ich die Kasse? Elektronisch über Mein ELSTER oder eine Schnittstelle der Kassensoftware. Papierformulare gibt es dafür nicht.
@@ -269,7 +355,7 @@ Quellen: Finanzverwaltung NRW: Mitteilungspflicht elektronischer Aufzeichnungssy
 
 ### TSE-Zertifikat läuft ab: Was Sie tun müssen (https://kassen-orth.de/ratgeber/tse-zertifikat-abgelaufen/)
 Status: Gilt bereits – Daueraufgabe: viele TSEs aus 2020/21 laufen 2025 bis 2027 ab.
-Kurz gesagt: Das Zertifikat einer TSE (technische Sicherheitseinrichtung) ist meist fünf Jahre gültig, bei manchen Modellen sieben. Läuft es ab, kann die TSE keine Bons mehr signieren. Viele Hardware-TSEs aus 2020 und 2021 sind deshalb 2025 bis 2027 fällig und müssen getauscht, ab- und neu angemeldet werden.
+Kurz gesagt: Das Zertifikat einer TSE (technische Sicherheitseinrichtung) ist meist fünf Jahre gültig, bei manchen Modellen sieben. Läuft es ab, kann die TSE keine Bons mehr signieren. Viele Hardware-TSEs aus 2020 und 2021 sind deshalb 2025 bis 2027 fällig. Beim Tausch wird die neue TSE eingesetzt, die alte gesichert, beim Finanzamt ab- und die neue angemeldet und die Verfahrensdokumentation angepasst. Den TSE-Tausch biete ich zum Festpreis an, den Sie vorher kennen.
 Die technische Sicherheitseinrichtung (TSE) signiert jeden Bon. Ihr Zertifikat ist meist fünf Jahre gültig, bei manchen Modellen sieben. Läuft es ab, kann die TSE nicht mehr signieren, und die Kasse ist nicht mehr ordnungsgemäß.
 #### Wer sollte seine TSE jetzt prüfen?
 Betroffen sind vor allem Hardware-TSEs, die 2020 und 2021 eingebaut wurden, als die TSE-Pflicht kam. Ob die Laufzeit ab Herstellung oder ab Aktivierung zählt, hängt vom Hersteller ab. Das Ablaufdatum steht in der Kassensoftware oder im Datenblatt der TSE.
@@ -278,10 +364,11 @@ Betroffen sind vor allem Hardware-TSEs, die 2020 und 2021 eingebaut wurden, als 
 - Daten der alten TSE sichern und aufbewahren
 - Alte TSE beim Finanzamt abmelden, neue melden (Mein ELSTER)
 - Verfahrensdokumentation anpassen
-#### Hilfe beim Tausch
-Den Tausch übernehme ich auch für Kassen, die ich nicht selbst eingerichtet habe. Für Ab- und Anmeldung beim Finanzamt bekommen Sie eine Checkliste. Läuft Ihre TSE bald ab, ist das ein guter Zeitpunkt, die ganze Kasse zu prüfen.
+#### Wer tauscht die TSE?
+Ich biete den TSE-Tausch zum Festpreis an, den Sie vorher kennen. Das gilt auch für Kassen, die ich nicht selbst eingerichtet habe. Für Ab- und Anmeldung beim Finanzamt bekommen Sie eine Checkliste. Läuft Ihre TSE bald ab, ist das ein guter Zeitpunkt, die ganze Kasse zu prüfen. Mit dem [Wartungsvertrag](/#wartung) prüfe ich das Ablaufdatum jedes Jahr.
 - Wie lange ist eine TSE gültig? Meist fünf Jahre, bei manchen Modellen sieben. Ob ab Herstellung oder Aktivierung gezählt wird, hängt vom Hersteller ab.
 - Was passiert, wenn die TSE abgelaufen ist? Die TSE kann keine Bons mehr signieren. Die Kasse ist dann nicht mehr ordnungsgemäß, bis eine neue TSE eingesetzt ist.
+- Wer tauscht meine TSE? Ich übernehme den TSE-Tausch zum Festpreis, den Sie vorher kennen, auch bei Kassen, die ich nicht eingerichtet habe.
 - Was muss ich nach dem TSE-Tausch melden? Die alte TSE beim Finanzamt abmelden und die neue melden, über Mein ELSTER. Außerdem die Verfahrensdokumentation anpassen.
 Quellen: Handwerksblatt: Ablaufdatum der Zertifikate für die TSE prüfen (https://www.handwerksblatt.de/handwerkspolitik/themen-specials/registrierkassen-worauf-muessen-haendler-achten/registrierkassen-ablaufdatum-der-zertifikate-fuer-die-tse-pruefen); fiskaltrust: TSE-Austausch 2025 und darüber hinaus (https://fiskaltrust.eu/news/tse-austausch-2025-und-daruber-hinaus/)
 
@@ -295,7 +382,7 @@ Seit dem 1. Januar 2026 gilt für Speisen in der Gastronomie dauerhaft der ermä
 - Menüs und Kombipreise aufteilen, etwa Essen mit Getränk
 - Buffets mit Getränken anteilig aufteilen
 - Milchmischgetränke mit mindestens 75 % Milch gehen zum Mitnehmen mit 7 %
-#### Dokumentation
+#### Was müssen Sie dokumentieren?
 Die Umstellung gehört in die Verfahrensdokumentation der Kasse: wann, welche Artikel, wer es geändert hat. Bei einer Kassennachschau ist das die erste Frage.
 - Seit wann gelten 7 % auf Speisen? Seit 1. Januar 2026, dauerhaft, durch das Steueränderungsgesetz 2025.
 - Gelten 7 % auch für Getränke? Nein. Getränke bleiben bei 19 %. Eine Ausnahme sind Milchmischgetränke mit mindestens 75 % Milch zum Mitnehmen.
@@ -303,15 +390,15 @@ Die Umstellung gehört in die Verfahrensdokumentation der Kasse: wann, welche Ar
 Quellen: IHK Dresden: Dauerhafte Steuersenkung auf Speisen seit 1. Januar in Kraft (https://www.ihk.de/dresden/servicenavigation/presse-publikationen/meldungen/dauerhafte-steuersenkung-auf-speisen-seit-1-januar-in-kraft-6929266); IHK Schwaben: Mehrwertsteuer in Gastronomie und Hotellerie (https://www.ihk.de/schwaben/produktmarken/branchen-und-netzwerke/freizeitwirtschaft-gastgewerbe-tourismus/aktuelles-freizeitwirtschaft/mehrwertsteuer-in-gastronomie-und-hotellerie-6926640)
 
 ### Pflicht zur Kartenzahlung: Was bisher geplant ist (https://kassen-orth.de/ratgeber/kartenzahlung-pflicht/)
-Status: Geplant, nicht beschlossen – Eckpunkte des BMF vom 11.09.2026, noch kein Gesetzentwurf.
-Kurz gesagt: Eine Pflicht zur Kartenzahlung gibt es in Deutschland noch nicht. Das Bundesfinanzministerium hat am 11. September 2026 nur Eckpunkte vorgelegt: Betriebe sollen künftig mindestens eine digitale Zahlungsart neben Bargeld anbieten. Ein Gesetzentwurf und ein festes Datum fehlen (Stand 23.11.2026).
+Status: Geplant, nicht beschlossen – Eckpunkte des BMF vom 11.09.2026, bis 19.12.2026 kein Gesetzentwurf veröffentlicht.
+Kurz gesagt: Eine Pflicht zur Kartenzahlung gibt es in Deutschland noch nicht. Das Bundesfinanzministerium hat am 11. September 2026 nur Eckpunkte vorgelegt: Betriebe sollen künftig mindestens eine digitale Zahlungsart neben Bargeld anbieten. Ein Gesetzentwurf und ein festes Datum fehlen (Stand 19.12.2026).
 Das Bundesfinanzministerium hat am 11. September 2026 Eckpunkte vorgelegt: Betriebe sollen künftig mindestens eine digitale Zahlungsart neben Bargeld anbieten. Ein Gesetzentwurf liegt noch nicht vor, ein festes Datum gibt es nicht.
 #### Was ist zur Kartenzahlungspflicht bekannt?
 - Mindestens eine digitale Zahlungsart, darunter ein europäisches Verfahren
 - Bargeld bleibt erlaubt
 - Ausnahmen für gemeinnützige Vereine vorgesehen
 - Ziel ist 2027, ohne festes Datum
-#### Was das für Ihre Kasse heißt
+#### Was heißt das für Ihre Kasse?
 Ein Kartenterminal, das mit der Kasse verbunden ist, spart doppeltes Eintippen und Fehler beim Abschluss. In beiden Paketen binde ich das BestPay-Terminal an die Kasse an; Gerät und Gebühren laufen direkt über BestPay. Die Kartengebühren rechnet BestPay direkt mit Ihnen ab.
 - Muss ich ab 2027 Kartenzahlung anbieten? Das ist nicht beschlossen. Es gibt nur Eckpunkte des Finanzministeriums mit dem Ziel 2027, aber noch keinen Gesetzentwurf.
 - Bleibt Bargeld erlaubt? Ja. Nach den Eckpunkten bleibt Bargeld erlaubt; dazu käme mindestens eine digitale Zahlungsart.
@@ -319,7 +406,7 @@ Ein Kartenterminal, das mit der Kasse verbunden ist, spart doppeltes Eintippen u
 Quellen: ZDFheute: Kartenzahlung überall möglich (https://www.zdfheute.de/wirtschaft/kartenzahlung-ueberall-moeglich-gesetzentwurf-bargeld-finanzministerium-100.html); gruendung.de: Kartenzahlungspflicht (https://www.gruendung.de/kartenzahlung/pflicht/)
 
 ### Kasse fürs Vereinsfest: offene Ladenkasse oder Eventkasse? (https://kassen-orth.de/ratgeber/kasse-vereinsfest/)
-Status: Gilt bereits – Heutige Rechtslage; Kassenpflicht ab 2028 nur als Entwurf.
+Status: Gilt bereits – Heutige Rechtslage; Kassenpflicht ab 2028 beschlossen (Bundestag 11.12., Bundesrat 18.12.2026).
 Kurz gesagt: Ein Vereinsfest braucht heute keine elektronische Kasse; eine offene Ladenkasse mit täglichem Kassenbericht ist erlaubt. Wer aber elektronisch kassiert, auch mit einer gemieteten Kasse, braucht eine zertifizierte TSE, muss Belege ausgeben und die Kasse nach Beginn und nach Ende der Nutzung beim Finanzamt melden.
 Ob Dorffest, Weinfest oder Weihnachtsmarkt: Viele Vereine fragen sich, ob sie eine elektronische Kasse brauchen. Kurz gesagt: Heute gibt es keine Pflicht dazu. Wer aber elektronisch kassiert, muss die Regeln für elektronische Kassen einhalten, auch bei einem gemieteten Gerät für ein Wochenende.
 #### Braucht ein Vereinsfest heute eine Kasse?
@@ -330,34 +417,64 @@ Ob Dorffest, Weinfest oder Weihnachtsmarkt: Viele Vereine fragen sich, ob sie ei
 #### Was muss bei einer gemieteten Kasse gemeldet werden?
 Gemietete oder geleaste Kassen stehen gekauften gleich. Gemeldet wird über Mein ELSTER innerhalb eines Monats nach Beginn der Nutzung und innerhalb eines Monats nach der Rückgabe. Nach Auffassung der bayerischen Finanzverwaltung meldet der Verein oder Veranstalter, der die Kasse nutzt. Eine Vereinfachung für Kurzzeitmiete gibt es nach unserer Recherche nicht.
 Wer bei mir eine Eventkasse mietet, bekommt eine Checkliste mit allen Angaben zu Kasse und TSE für die Meldung.
-#### Steuern beim Vereinsfest
+#### Welche Steuern fallen beim Vereinsfest an?
 Der Verkauf von Speisen und Getränken auf einem Fest gehört bei gemeinnützigen Vereinen zum wirtschaftlichen Geschäftsbetrieb. Seit dem 1. Januar 2026 liegt die Besteuerungsgrenze dafür bei 50.000 € Einnahmen im Jahr, vorher waren es 45.000 €. Für die Einzelheiten ist Ihr Steuerberater der richtige Ansprechpartner.
-#### Was sich ab 2028 ändern könnte
-Der Entwurf zum Zweiten Kassengesetz sieht ab 2028 eine Kassenpflicht für Betriebe mit mehr als 100.000 € Umsatz vor; wer weniger als 12.000 € bar einnimmt, wäre ausgenommen. Vereine nennt der Entwurf nicht ausdrücklich. Als möglichen Ausnahmefall erwähnt die Begründung eine besondere Jubiläumsfeier, wenn die Grenze nur dadurch überschritten wird. Weitere Ausnahmen soll eine Verordnung regeln, die noch nicht vorliegt.
-#### Wann sich eine Eventkasse lohnt
+#### Was ändert sich ab 2028 für Vereinsfeste?
+Das Zweite Kassengesetz bringt ab 2028 eine Kassenpflicht für Betriebe mit mehr als 100.000 € Umsatz; wer weniger als 12.000 € bar einnimmt, ist ausgenommen. Der Bundestag hat es am 11. Dezember 2026 beschlossen, der Bundesrat hat am 18. Dezember 2026 zugestimmt. Vereine nennt das Gesetz nicht ausdrücklich. Als möglichen Ausnahmefall erwähnt die Begründung eine besondere Jubiläumsfeier, wenn die Grenze nur dadurch überschritten wird. Mehr dazu im Ratgeber [Kassenpflicht für Vereine](/ratgeber/kassenpflicht-vereine/).
+#### Wann lohnt sich eine Eventkasse?
 - Mehrere Feste im Jahr mit derselben Artikelliste
 - Mehrere Ausschankstellen, bei denen Abrechnung und Schwund ein Thema sind
 - Gäste, die mit Karte zahlen wollen
 - Pfand oder Bons, die sauber abgerechnet werden sollen
-#### Wann eine offene Ladenkasse reicht
+#### Wann reicht eine offene Ladenkasse?
 Bei kleinen Festen mit wenigen Artikeln und reinem Barverkauf ist die offene Ladenkasse oft die einfachere Lösung. Wertmarken oder Bons können helfen: Dann wird nur der Verkauf der Marken an einer Stelle erfasst. Wie das in Ihrem Verein sauber dokumentiert wird, klären Sie mit Ihrem Steuerberater.
 - Braucht ein Vereinsfest eine Registrierkasse? Nein, heute nicht. Eine offene Ladenkasse mit täglichem Kassenbericht ist erlaubt.
 - Muss eine gemietete Kasse fürs Fest gemeldet werden? Ja. Gemietete Kassen gelten wie gekaufte und werden innerhalb eines Monats nach Beginn und nach Ende der Nutzung über Mein ELSTER gemeldet.
 - Wie hoch ist die Besteuerungsgrenze für Vereine? Seit 1. Januar 2026 liegt sie bei 50.000 € Einnahmen im Jahr aus dem wirtschaftlichen Geschäftsbetrieb, vorher 45.000 €.
 Quellen: Bundestag: Drucksache 21/8867 (Entwurf Zweites Kassengesetz) (https://dserver.bundestag.de/btd/21/088/2108867.pdf); BMF-Schreiben vom 28.06.2024 zur Mitteilungspflicht (https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Weitere_Steuerthemen/Abgabenordnung/2024-06-28-mitteilungsverpflichtung-nach-AO.pdf); Bayerisches Landesamt für Steuern: Leitfaden Kassenführung Festzelte (https://www.finanzamt.bayern.de/Informationen/Steuerinfos/Broschueren/2021-08-04_Leitfaden_Kassenfuehrung_Festzelte.pdf); EY: Steueränderungsgesetz 2025 (Besteuerungsgrenze 50.000 €) (https://www.ey.com/content/dam/ey-unified-site/ey-com/de-de/technical/steuernachrichten/documents/ey-steuernachrichten-kw49-staendg2025-gesetzesbeschluss-04-12-2025.pdf)
 
+### Kassenpflicht für Vereine: Was heute gilt und was ab 2028 kommt (https://kassen-orth.de/ratgeber/kassenpflicht-vereine/)
+Status: Gilt bereits – Heutige Rechtslage; Kassenpflicht ab 2028 beschlossen (Bundestag 11.12., Bundesrat 18.12.2026).
+Kurz gesagt: Ein Verein braucht heute keine Registrierkasse; eine offene Ladenkasse mit täglichem Kassenbericht ist erlaubt. Wer elektronisch kassiert, braucht eine zertifizierte TSE, gibt Belege aus und meldet die Kasse über Mein ELSTER. Ab 1. Januar 2028 gilt eine Kassenpflicht für Betriebe mit Gewinneinkünften und mehr als 100.000 € Umsatz, Barumsatz unter 12.000 € ausgenommen; Vereine nennt das Gesetz nicht ausdrücklich (Stand 19.12.2026).
+Ob Vereinsheim, Sportfest oder Weinfest: Viele Vorstände fragen, ob ihr Verein eine Registrierkasse braucht. Heute gibt es dafür keine allgemeine Pflicht. Wer aber elektronisch kassiert, muss die Regeln für elektronische Kassen einhalten. Ab 2028 kommt eine Kassenpflicht, die vom Umsatz abhängt.
+#### Ist eine Registrierkasse für Vereine heute Pflicht?
+- Eine allgemeine Pflicht zur elektronischen Kasse gibt es nicht; eine offene Ladenkasse mit täglichem Kassenbericht ist erlaubt
+- Wer eine elektronische Kasse nutzt, braucht eine zertifizierte TSE und muss Belege ausgeben (§ 146a AO)
+- Jede elektronische Kasse wird seit 1. Januar 2025 über Mein ELSTER gemeldet, innerhalb eines Monats nach Anschaffung
+- Gemietete Kassen gelten wie gekaufte; gemeldet wird nach Beginn und nach Ende der Nutzung
+- Eine Kassennachschau ist unangekündigt möglich, auch bei offener Ladenkasse
+#### Gilt die Kassenpflicht ab 2028 auch für Vereine?
+Der Bundestag hat das Zweite Kassengesetz am 11. Dezember 2026 beschlossen, der Bundesrat hat am 18. Dezember 2026 zugestimmt. Ab 1. Januar 2028 müssen Steuerpflichtige mit Gewinneinkünften elektronisch kassieren, wenn ihr Gesamtumsatz über 100.000 € im Jahr liegt. Die Grenze wird für jeden Betrieb gesondert geprüft. Wer weniger als 12.000 € im Jahr bar einnimmt, ist ausgenommen.
+Vereine nennt das Gesetz nicht ausdrücklich. Das Finanzamt kann auf Antrag befreien, etwa wenn die Grenze nur einmal überschritten wird; die Begründung des Entwurfs nennt als Beispiel eine besondere Jubiläumsfeier. Weitere Ausnahmen soll eine Verordnung regeln, die noch nicht vorliegt. Ob Ihr Verein betroffen ist, klären Sie bitte mit Ihrem Steuerberater.
+#### Welche Kasse passt zu Vereinsheim und Fest?
+- Vereinsheim oder Vereinsgaststätte mit täglichem Betrieb: eine eigene Kasse, etwa Kasse Kompakt, auch als Monatsmiete
+- Ein bis zwei Feste im Jahr: die Eventkasse je Wochenende, die TSE lagere ich bis zum nächsten Fest ein
+- Kleines Fest mit wenigen Artikeln und nur Barzahlung: oft reicht heute die offene Ladenkasse
+#### Ab wann zahlt ein Verein Steuern auf Festumsätze?
+Der Verkauf von Speisen und Getränken gehört bei gemeinnützigen Vereinen zum wirtschaftlichen Geschäftsbetrieb. Seit dem 1. Januar 2026 liegt die Besteuerungsgrenze dafür bei 50.000 € Einnahmen im Jahr. Mehr zur Kasse auf dem Fest steht im Ratgeber [Kasse fürs Vereinsfest](/ratgeber/kasse-vereinsfest/).
+- Ist eine Registrierkasse für Vereine Pflicht? Heute nicht. Eine offene Ladenkasse mit täglichem Kassenbericht ist erlaubt. Wer elektronisch kassiert, braucht eine TSE, gibt Belege aus und meldet die Kasse beim Finanzamt.
+- Gilt die Kassenpflicht ab 2028 auch für Vereine? Das Gesetz nennt Vereine nicht ausdrücklich. Es gilt für Steuerpflichtige mit Gewinneinkünften und mehr als 100.000 € Gesamtumsatz je Betrieb, Barumsatz unter 12.000 € ausgenommen. Klären Sie Ihren Fall mit Ihrem Steuerberater.
+- Muss der Verein eine gemietete Kasse melden? Ja. Gemietete Kassen gelten wie gekaufte und werden innerhalb eines Monats nach Beginn und nach Ende der Nutzung über Mein ELSTER gemeldet.
+Quellen: Abgabenordnung § 146a: Ordnungsvorschrift für elektronische Aufzeichnungssysteme (https://www.gesetze-im-internet.de/ao_1977/__146a.html); Kassensicherungsverordnung (KassenSichV) (https://www.gesetze-im-internet.de/kassensichv/); BMF-Schreiben vom 28.06.2024 zur Mitteilungspflicht (https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Weitere_Steuerthemen/Abgabenordnung/2024-06-28-mitteilungsverpflichtung-nach-AO.pdf); Bundestag: Drucksache 21/8867 (Gesetzentwurf Zweites Kassengesetz) (https://dserver.bundestag.de/btd/21/088/2108867.pdf); Ebner Stolz: Bundestag beschließt Zweites Kassengesetz (11.12.2026) (https://www.ebnerstolz.de/de/unser-angebot/leistungen/steuerberatung/allgemeine-steuerberatung/zweites-kassengesetz-beschlossen-117429.html); Bayerisches Landesamt für Steuern: Leitfaden Kassenführung Festzelte (https://www.finanzamt.bayern.de/Informationen/Steuerinfos/Broschueren/2021-08-04_Leitfaden_Kassenfuehrung_Festzelte.pdf)
+
 ## Häufige Fragen
-- Was ist Kassen Orth? Kassen Orth ist ein Kassenanbieter aus Losheim am See im Saarland. Inhaber Lucas Orth richtet Kassensysteme mit TSE und Anbindung ans Kartenterminal für Gastronomie, Einzelhandel, Friseure und Vereine im Saarland und in der Region Trier ein, zum Festpreis ab 1.900 € netto und bei den Kunden vor Ort.
+- Was ist Kassen Orth? Kassen Orth ist das Kassen-Angebot von Lucas Orth aus Losheim am See im Saarland. Lucas Orth richtet Kassensysteme mit TSE und Anbindung ans Kartenterminal für Gastronomie, Einzelhandel, Friseure und Vereine im Saarland und in der Region Trier ein, zum Festpreis ab 1.900 € netto und bei den Kunden vor Ort.
 - Was kostet ein Kassensystem bei Ihnen? Kasse Kompakt kostet 1.900 €, Kasse Komplett ab der zweiten Kasse oder mit weiteren Geräten 2.900 €, jeweils einmalig und netto, mit Hardware, Einrichtung und Ihren Artikeln. Das Kartenterminal kommt über BestPay und wird von mir angebunden. Die Software-Gebühren rechnet der Softwareanbieter direkt mit Ihnen ab.
 - Welche laufenden Kosten kommen dazu? Die Gebühren der Kassensoftware rechnet der Softwareanbieter direkt mit Ihnen ab. Kartenterminal und Kartengebühren laufen direkt über BestPay. Der Wartungsvertrag mit Ersatzkasse ist optional und kostet 39 € im Monat, jede weitere Kasse 15 €.
-- Wie schnell melden Sie sich nach einer Anfrage? Spätestens am nächsten Werktag, persönlich von Lucas Orth. Wenn Sie eine Telefonnummer angeben, rufe ich Sie zurück. Eilt es, erreichen Sie mich direkt unter 0176 4655 1183 oder per WhatsApp.
+- Wie schnell melden Sie sich nach einer Anfrage? Spätestens am nächsten Werktag, persönlich von Lucas Orth. Wenn Sie eine Telefonnummer angeben, rufe ich Sie zurück. Eilt es, erreichen Sie mich direkt unter +49 176 4655 1183 oder per WhatsApp.
 - Was bringt der Wartungsvertrag? Für 39 € im Monat (jede weitere Kasse +15 €): Ersatzkasse bei Ausfall, Fernwartung und Hilfe werktags, Updates und ein jährlicher Check inklusive TSE-Ablauf. Ohne Vertrag helfe ich nach Aufwand.
 - Muss ich meine Kasse beim Finanzamt melden? Ja. Seit 2025 gilt die Mitteilungspflicht über Mein ELSTER. Eine neue Kasse melden Sie oder Ihr Steuerberater innerhalb eines Monats. Nach der Einrichtung bekommen Sie eine Checkliste mit allen nötigen Angaben.
 - Ist die Kasse TSE-konform? Ja. Jede Kasse, die ich einrichte, arbeitet mit zertifizierter TSE und liefert die Daten im Format DSFinV-K für die Kassennachschau.
 - Arbeiten Sie nur mit Speedy? Speedy Kasse und BestPay sind mein Standard. Passt ein anderes System besser, etwa Retail7 oder SumUp, richte ich das ein.
 - Wie lange dauert es bis zur fertigen Kasse? Das hängt von Artikelzahl und Hardware ab. Den Starttermin legen wir im Angebot fest.
+- Tauschen Sie auch die TSE? Ja. Läuft Ihre TSE ab, tausche ich sie zum Festpreis, den Sie vorher kennen, auch bei Kassen, die ich nicht eingerichtet habe. Für Ab- und Anmeldung beim Finanzamt bekommen Sie eine Checkliste.
+- Wer bietet IT und Kassensysteme aus einer Hand? Lucas Orth aus Losheim am See: Kasse, Netzwerk, Webseite und Betreuung kommen bei ihm aus einer Hand, von einem Ansprechpartner. Kassen unter kassen-orth.de, Webseiten unter webdesign-orth.de, IT-Beratung unter lucas-orth.de.
 
 ## Kundenstimmen (Google, Lucas Orth)
-- „Von der ersten Minute wurde ich hervorragend von Herrn Orth betreut. Alles wurde zügig und in hervorragender Qualität umgesetzt. Herr Orth war jederzeit erreichbar. Wirklich klasse und eine 1000% Weiterempfehlung.“ – Marc Dörrenbächer, Allianz Versicherung
-- „Lucas Orth ist sehr kommunikativ, und es war von Anfang an klar, dass ihm der Erfolg unseres Unternehmens am Herzen liegt. Ich kann seine Dienstleistungen jedem wärmstens empfehlen, der einen echten Profi an seiner Seite braucht.“ – Nils Sturman, WTTech
-- „Die Zusammenarbeit hätte nicht besser laufen können. Von Anfang an hat Lucas nicht nur zuverlässig umgesetzt, was wir uns gewünscht haben, sondern eigenständig wertvolle Ideen eingebracht und aktive Lösungen vorgeschlagen.“ – Thomas Fuhlrott, zait GmbH & Co. KG
+- „Freundlich und hilfsbereit, nimmt sich Zeit für eine ausführliche Beratung - sowohl telefonisch als auch mit Termin direkt vor Ort. Fragen werden verständlich beantwortet und man fühlt sich jederzeit gut aufgehoben.“ – Michael Schillo
+- „Lucas Orth selbst ist im Umgang immer freundlich, hilfsbereit und selbst mit „technisch unbegabten Menschen“ immer sehr geduldig.“ – Lena Schweiger
+- „Er ist sehr kommunikativ, und es war von Anfang an klar, dass ihm der Erfolg unseres Unternehmens am Herzen liegt. Ich kann seine Dienstleistungen jedem wärmstens empfehlen, der einen echten Profi an seiner Seite braucht.“ – Nils Sturman
+- „Lucas ist sehr kompetent und freundlich, hat sich Zeit für uns genommen und bei Fragen immer direkt weitergeholfen. Die Zusammenarbeit war unkompliziert und angenehm.“ – Lea
+- „Herr Orth ist sehr freundlich, geduldig und zuvorkommend. Er konnte uns schnell bei unserem Anliegen behilflich sein.“ – Claudio Alexandre Dos Santos
+- „Super netter und schneller Service. Günstiger als die großen Player. sehr zu empfehlen“ – Michael Kreutz
+- „Nichts auszusetzen! Sehr netter Kontakt und äußerst kompetente und freundliche Beratung.“ – Kristin Wilhelm
