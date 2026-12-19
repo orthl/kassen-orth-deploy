@@ -46,6 +46,3 @@ ErrorDocument 404 /404.html
 
 # Verzeichnis-Listing aus
 Options -Indexes
-
-# alte Adresse der Live-Seite bis 19.12.2026
-RedirectMatch 301 ^/kasse-mieten-events/?$ /kasse-mieten/
