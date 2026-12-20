@@ -16,6 +16,8 @@ if ($name === '' || !filter_var($email, FILTER_VALIDATE_EMAIL) || $nachricht ===
     rahmen_antwort(false, $c['fehler'], 'pflichtfelder');
 }
 
+if (!rahmen_nachweis_ok($email)) rahmen_antwort(false, $c['fehler'], 'nachweis');
+
 $angaben = [['Name', $name], ['E-Mail', $email]];
 if ($telefon !== '') $angaben[] = ['Telefon', $telefon];
 foreach ($c['zusatz'] ?? [] as $feld) {
@@ -31,5 +33,5 @@ foreach (array_merge($c['auswahl'], $c['versteckt']) as $feld) {
 }
 $angaben[] = ['Nachricht', $nachricht];
 
-$ok = rahmen_zwei_mails($name, $email, $angaben, 'Anfrage', $seite);
+$ok = rahmen_zwei_mails($name, $email, $angaben, 'Anfrage', $seite, rahmen_verdacht($name, $nachricht));
 rahmen_antwort($ok, $c['fehler'], $ok ? '' : 'mail');
